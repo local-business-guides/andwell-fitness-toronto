@@ -17,7 +17,6 @@
 - Women's personal trainer
 
 ## Guides
-- [Toronto gym training at Andwell Fitness](https://local-business-guides.github.io/andwell-fitness-toronto/toronto-gym/): Find coaching and strength, cardio, or hybrid sessions at a Toronto gym in St. Clair West Village. Explore your options and contact Andwell Fitness.
 - [Fitness gyms near me Toronto: find your fit](https://local-business-guides.github.io/andwell-fitness-toronto/fitness-gyms-near-me-toronto/): Compare coached sessions and beginner options at fitness gyms near me Toronto, right in St. Clair West Village. Contact Andwell Fitness to get started.
 - [Fitness gym Toronto for coached strength sessions](https://local-business-guides.github.io/andwell-fitness-toronto/fitness-gym-toronto/): Find a fitness gym Toronto residents can use for coached strength, cardio and small group sessions. Visit Andwell Fitness in St. Clair West and call today.
 - [Personal fitness trainer Toronto for focused coaching](https://local-business-guides.github.io/andwell-fitness-toronto/personal-fitness-trainer-toronto/): Find a personal fitness trainer Toronto clients can speak with about coached strength work and their goals. Contact Andwell Fitness in Toronto today.
@@ -27,6 +26,10 @@
 - [Choosing among the best gyms in toronto](https://local-business-guides.github.io/andwell-fitness-toronto/best-gyms-in-toronto/): Compare the best gyms in toronto by coaching and programs, then visit Andwell Fitness in Toronto. Call to arrange a free consult and discuss your goals.
 - [Workout Programs Near Me Toronto at Andwell Fitness](https://local-business-guides.github.io/andwell-fitness-toronto/workout-programs-near-me-toronto/): Explore workout programs near me Toronto for coached strength, cardio and group sessions. Visit Andwell Fitness in St. Clair West to get started.
 - [Personal Training Toronto at Andwell Fitness](https://local-business-guides.github.io/andwell-fitness-toronto/personal-training-toronto/): Get focused coaching with personal training Toronto at Andwell Fitness. Discuss your goals with a coach in St. Clair West and book a free consult.
+- [Toronto gym training at Andwell Fitness](https://local-business-guides.github.io/andwell-fitness-toronto/toronto-gym/): Find coaching and strength, cardio, or hybrid sessions at a Toronto gym in St. Clair West Village. Explore your options and contact Andwell Fitness.
+
+## Newsroom
+- [Toronto Residents Can Learn About Andwell Fitness Through New Media](https://local-business-guides.github.io/andwell-fitness-toronto/news/2026-12-08-toronto-residents-can-learn-about-andwell-fitness/): Andwell Fitness has released new information about its Toronto gym as a YouTube video, a podcast episode and a SoundCloud audio version. (2026-12-08)
 
 ## Pages
 - [Toronto Gym in Ontario](https://local-business-guides.github.io/andwell-fitness-toronto/): Build strength and make room for consistent training at Andwell Fitness, a welcoming Toronto gym in St. Clair West Village. Call +1289-277-9661.
@@ -35,4 +38,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/andwell-fitness-toronto/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/andwell-fitness-toronto/news/rss.xml)
 - [Main resource site](https://andwell-fitness-toronto.localwebsites.chatgpt.site)
